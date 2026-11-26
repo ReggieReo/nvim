@@ -15,8 +15,8 @@ return {
         vim.keymap.set("n", "<M-k>", function() harpoon:list():select(3) end)
         vim.keymap.set("n", "<M-s>", function() harpoon:list():select(4) end)
         vim.keymap.set("n", "<leader><M-h>", function() harpoon:list():replace_at(1) end)
-        vim.keymap.set("n", "<leader><M-t>", function() harpoon:list():replace_at(2) end)
-        vim.keymap.set("n", "<leader><M-n>", function() harpoon:list():replace_at(3) end)
+        vim.keymap.set("n", "<leader><M-j>", function() harpoon:list():replace_at(2) end)
+        vim.keymap.set("n", "<leader><M-k>", function() harpoon:list():replace_at(3) end)
         vim.keymap.set("n", "<leader><M-s>", function() harpoon:list():replace_at(4) end)
     end
 }
